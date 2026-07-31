@@ -1,0 +1,16 @@
+{
+  "name": "developer-learning-dashboard",
+  "version": "1.0.0",
+  "description": "Full-Stack Developer Learning Dashboard",
+  "main": "backend/server.js",
+  "scripts": {
+    "dev:backend": "cd backend && node server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && node server.js"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
